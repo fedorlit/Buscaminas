@@ -1,0 +1,5 @@
+Cristian,2
+Cristian,2
+Fedor,3
+Matteo,0
+Pablo,20

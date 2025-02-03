@@ -1,0 +1,5 @@
+Fedor,./src/main/resources/predeterminado.png
+Cristian,./src/main/resources/predeterminado.png
+Pablo,./src/main/resources/predeterminado.png
+Matteo,./src/main/resources/predeterminado.png
+pepe,./src/main/resources/predeterminado.png

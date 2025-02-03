@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.buscaminas.RankingsController">
+   <children>
+      <ImageView fitHeight="430.0" fitWidth="689.0" layoutX="-66.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../390n56ivuxkc1.gif" />
+         </image>
+      </ImageView>
+      <TableView fx:id="tablaRankings" layoutX="250.0" layoutY="39.0" prefHeight="229.0" prefWidth="233.0" style="-fx-background-color: #5B8DC1; -fx-text-fill: white;">
+        <columns>
+          <TableColumn fx:id="columnaNombre" prefWidth="118.0" style="-fx-background-color: #5B8DC1; -fx-text-fill: white;" text="Nombre" />
+          <TableColumn fx:id="columnaTiempo" prefWidth="113.0" style="-fx-background-color: #5B8DC1; -fx-text-fill: white;" text="Tiempo" />
+        </columns>
+      </TableView>
+      <Button layoutX="14.0" layoutY="52.0" mnemonicParsing="false" onAction="#mostrarFacil" prefHeight="33.0" prefWidth="98.0" style="-fx-background-color: darkblue;" text="Facil" textFill="WHITE" />
+      <Button layoutX="14.0" layoutY="118.0" mnemonicParsing="false" onAction="#mostrarMedio" prefHeight="33.0" prefWidth="98.0" style="-fx-background-color: darkblue;" text="Medio" textFill="WHITE" />
+      <Button layoutX="14.0" layoutY="184.0" mnemonicParsing="false" onAction="#mostrarDificil" prefHeight="33.0" prefWidth="98.0" style="-fx-background-color: darkblue;" text="Dificil" textFill="WHITE" />
+      <Button layoutX="14.0" layoutY="252.0" mnemonicParsing="false" onAction="#mostrarPerso" prefHeight="33.0" prefWidth="98.0" style="-fx-background-color: darkblue;" text="Personalizado" textFill="WHITE" />
+      <Button layoutX="14.0" layoutY="318.0" mnemonicParsing="false" onAction="#salir" prefHeight="33.0" prefWidth="98.0" style="-fx-background-color: darkblue;" text="Salir" textFill="WHITE" />
+   </children>
+</Pane>

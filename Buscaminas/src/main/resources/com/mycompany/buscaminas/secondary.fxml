@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="500.0" style="-fx-background-color: #DA4486;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.buscaminas.SecondaryController">
+   <children>
+      <ImageView fitHeight="508.0" fitWidth="736.0" layoutX="-68.0" layoutY="-20.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../8ntuirm2c28c1.gif" />
+         </image>
+      </ImageView>
+      <TableView fx:id="tablaJugadores" layoutX="24.0" layoutY="29.0" prefHeight="265.0" prefWidth="240.0" style="-fx-background-color: #DA4486; -fx-border-color: #6A0DAD; -fx-border-width: 2px; -fx-border-style: solid;">
+        <columns>
+          <TableColumn fx:id="columnaNombre" prefWidth="116.0" style="-fx-background-color: #DA4486; -fx-text-fill: #0b1786;" text="Nombre" />
+          <TableColumn fx:id="columnaImagen" prefWidth="122.0" style="-fx-background-color: #DA4486; -fx-text-fill: #0b1786;" text="Imagen" />
+        </columns>
+      </TableView>
+      <Button fx:id="btnAñadir" layoutX="404.0" layoutY="29.0" mnemonicParsing="false" onAction="#Añadir" prefHeight="25.0" prefWidth="79.0" style="-fx-background-color: #DA4486; -fx-text-fill: black; -fx-font-weight: bold; -fx-border-color: #6A0DAD; -fx-border-width: 2px; -fx-border-style: solid; -fx-background-insets: 0; -fx-background-radius: 5px;" text="Añadir" />
+      <Button fx:id="btnModificar" layoutX="404.0" layoutY="129.0" mnemonicParsing="false" onAction="#Modificar" prefHeight="25.0" prefWidth="79.0" style="-fx-background-color: #DA4486; -fx-text-fill: black; -fx-font-weight: bold; -fx-border-color: #6A0DAD; -fx-border-width: 2px; -fx-border-style: solid; -fx-background-insets: 0; -fx-background-radius: 5px;" text="Modificar" />
+      <Button fx:id="btnBorrar" layoutX="404.0" layoutY="79.0" mnemonicParsing="false" onAction="#Borrar" prefHeight="25.0" prefWidth="79.0" style="-fx-background-color: #DA4486; -fx-text-fill: black; -fx-font-weight: bold; -fx-border-color: #6A0DAD; -fx-border-width: 2px; -fx-border-style: solid; -fx-background-insets: 0; -fx-background-radius: 5px;" text="Borrar" />
+      <Button fx:id="btnVolver" layoutX="404.0" layoutY="179.0" mnemonicParsing="false" onAction="#Volver" prefHeight="25.0" prefWidth="79.0" style="-fx-background-color: #DA4486; -fx-text-fill: black; -fx-font-weight: bold; -fx-border-color: #6A0DAD; -fx-border-width: 2px; -fx-border-style: solid; -fx-background-insets: 0; -fx-background-radius: 5px;" text="Volver" />
+   </children>
+</Pane>

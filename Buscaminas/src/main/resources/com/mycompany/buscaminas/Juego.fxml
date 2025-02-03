@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.RadioMenuItem?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.StackPane?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="625.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.buscaminas.JuegoController">
+   <children>
+      <ImageView fitHeight="541.0" fitWidth="800.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../juego.gif" />
+         </image>
+      </ImageView>
+      <MenuBar layoutY="-4.0" prefHeight="31.0" prefWidth="800.0">
+        <menus>
+          <Menu mnemonicParsing="false" text="Juego">
+            <items>
+              <MenuItem mnemonicParsing="false" onAction="#NuevaPartida" text="Nueva Partida" />
+                  <MenuItem fx:id="btnSalir" mnemonicParsing="false" onAction="#Salir" text="Salir" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Ayuda">
+            <items>
+              <MenuItem mnemonicParsing="false" onAction="#VerInfo" text="Como se juega" />
+            </items>
+          </Menu>
+        </menus>
+         <padding>
+            <Insets top="5.0" />
+         </padding>
+      </MenuBar>
+      <StackPane fx:id="stackPane" layoutX="33.0" layoutY="44.0" prefHeight="401.0" prefWidth="560.0">
+        <children>
+            <GridPane fx:id="facilGrid">
+
+            </GridPane>
+            <GridPane fx:id="medioGrid">
+
+            </GridPane>
+            <GridPane fx:id="dificilGrid" prefHeight="619.0" prefWidth="757.0">
+
+            </GridPane>
+        </children>
+      </StackPane>
+      <MenuButton fx:id="selectorDific" layoutX="474.0" layoutY="453.0" mnemonicParsing="false" popupSide="TOP" prefHeight="25.0" prefWidth="137.0">
+        <items>
+            <RadioMenuItem fx:id="btnFacil" mnemonicParsing="false" text="Facil">
+               <toggleGroup>
+                  <ToggleGroup fx:id="Dificultad" />
+               </toggleGroup></RadioMenuItem>
+            <RadioMenuItem fx:id="btnMedio" mnemonicParsing="false" text="Medio" toggleGroup="$Dificultad" />
+            <RadioMenuItem fx:id="btnDificil" mnemonicParsing="false" text="Dificil" toggleGroup="$Dificultad" />
+            <RadioMenuItem fx:id="btnPersonalizado" mnemonicParsing="false" text="Personalizado" toggleGroup="$Dificultad" />
+        </items>
+      </MenuButton>
+      <Button fx:id="btnReiniciar" layoutX="33.0" layoutY="453.0" mnemonicParsing="false" onAction="#reiniciar" text="Reiniciar" />
+      <Label fx:id="contador" layoutX="309.0" layoutY="457.0" prefHeight="17.0" prefWidth="107.0" />
+   </children>
+</Pane>

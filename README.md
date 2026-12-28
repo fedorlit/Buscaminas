@@ -36,6 +36,8 @@ Ejecútalo desde esa carpeta: ahí están los archivos de jugadores y rankings.
 
 ## Estructura
 
+Dentro de la carpeta `Buscaminas/`:
+
 ```
 src/main/java/       controladores de cada pantalla y modelo Jugador
 src/main/resources/  vistas FXML e imágenes
